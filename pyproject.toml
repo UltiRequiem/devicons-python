@@ -10,7 +10,7 @@ readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
 authors = [{ name = "Eliaz Bobadilla", email = "eliaz.bobadilladev@gmail.com" }]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 keywords = ["icons", "nerd-fonts", "devicons", "terminal", "cli", "file-icons"]
 classifiers = [
   "Development Status :: 4 - Beta",
@@ -32,7 +32,7 @@ Changelog = "https://github.com/UltiRequiem/devicons-python/blob/main/CHANGELOG.
 devicons = "devicons.cli:main"
 
 [dependency-groups]
-dev = ["pytest>=8", "ruff>=0.17.8"]
+dev = ["pytest>=9.0.3", "ruff>=0.17.8"]
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/devicons"]

@@ -8,7 +8,7 @@
 File and folder icons for the terminal, as [Nerd Font](https://www.nerdfonts.com) glyphs. Give it a path, get
 back the one-character icon for it: Python for `.py`, a git logo for `.git`, a book for `README.md`.
 
-Zero dependencies, fully typed, Python 3.9+.
+Zero dependencies, fully typed, Python 3.10+.
 
 > [!IMPORTANT]
 > **The icons only show up if your terminal uses a Nerd Font.** With a normal font you get empty boxes. This is
