@@ -7,7 +7,7 @@ Zero dependencies, fully typed, Python 3.10+.
 
 > [!IMPORTANT]
 > **The icons only show up if your terminal uses a Nerd Font.** With a normal font you get empty boxes. This is
-> the number one question about this package, so it has its own page: **[docs/fonts.md](./docs/fonts.md)**.
+> the number one question about this package, so it has its own page: **[docs/fonts.md](https://github.com/UltiRequiem/devicons-python/blob/main/docs/fonts.md)**.
 > Run `devicons --check-font` to test your setup in ten seconds.
 
 ## Install
@@ -80,4 +80,4 @@ The mapping from file types to icons comes from [vim-devicons](https://github.co
 
 ## License
 
-MIT, see [LICENSE](./LICENSE).
+MIT, see [LICENSE](https://github.com/UltiRequiem/devicons-python/blob/main/LICENSE).

@@ -27,7 +27,7 @@ __all__ = [
     "icon_for_file",
 ]
 
-__version__ = "0.2.0"
+__version__ = "0.2.1"
 
 DEFAULT_FILE_ICON = ""  # fa-file
 DEFAULT_DIRECTORY_ICON = ""  # custom-folder
