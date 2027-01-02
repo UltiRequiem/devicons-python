@@ -1,10 +1,5 @@
 # devicons
 
-[![CI](https://github.com/UltiRequiem/devicons-python/actions/workflows/ci.yaml/badge.svg)](https://github.com/UltiRequiem/devicons-python/actions/workflows/ci.yaml)
-[![PyPI](https://img.shields.io/pypi/v/devicons)](https://pypi.org/project/devicons/)
-[![Python](https://img.shields.io/pypi/pyversions/devicons)](https://pypi.org/project/devicons/)
-[![License](https://img.shields.io/github/license/UltiRequiem/devicons-python)](./LICENSE)
-
 File and folder icons for the terminal, as [Nerd Font](https://www.nerdfonts.com) glyphs. Give it a path, get
 back the one-character icon for it: Python for `.py`, a git logo for `.git`, a book for `README.md`.
 
