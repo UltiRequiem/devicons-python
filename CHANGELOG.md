@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1
+
+- Fix links and images on the PyPI project page.
+
 ## 0.2.0
 
 First real release. The 0.1.0 on PyPI was only the raw tables.

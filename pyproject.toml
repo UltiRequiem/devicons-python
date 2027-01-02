@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "devicons"
-version = "0.2.0"
+version = "0.2.1"
 description = "File and folder icons for the terminal, as Nerd Font glyphs."
 readme = "README.md"
 license = "MIT"
